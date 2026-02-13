@@ -11,69 +11,61 @@ import { ProtectedRoute } from './components/ProtectedRoute';
 
 function HomePage() {
   const { user } = useAuth();
-  
+
   return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-100 via-purple-100 to-pink-100 p-6">
+    <div className="min-h-screen p-6" style={{ backgroundColor: '#88304e' }}>
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12">
-          <h1 className="text-5xl font-bold text-gray-900 mb-4">Docsier AI Agents</h1>
-          <p className="text-xl text-gray-600 mb-2">
+          <h1 className="text-5xl font-bold text-white mb-4">Docsier AI Agents</h1>
+          <p className="text-xl text-gray-200 mb-2">
             Sistema integrado de agentes inteligentes para gestión legal
           </p>
           {user && (
-            <p className="text-lg text-indigo-600 font-semibold">
+            <p className="text-lg text-pink-200 font-semibold">
               Bienvenido, {user.name}!
             </p>
           )}
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {/* Secretaria Agent */}
+          {/* Fechas Criticas */}
           <Link
             to="/secretaria"
-            className="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-indigo-500"
+            className="rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-white"
+            style={{ backgroundColor: '#f7374f' }}
           >
-            <Calendar className="w-16 h-16 text-indigo-600 mb-4" />
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Agente Secretaria</h2>
-            <p className="text-gray-600">
+            <Calendar className="w-16 h-16 text-white mb-4" />
+            <h2 className="text-2xl font-bold text-white mb-2">Fechas Criticas</h2>
+            <p className="text-gray-100">
               Extracción inteligente de plazos y fechas críticas con clasificación de riesgo
             </p>
           </Link>
 
-          {/* Archivista Agent */}
+          {/* Documentacion Pendiente */}
           <Link
             to="/archivista"
-            className="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-purple-500"
+            className="rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-white"
+            style={{ backgroundColor: '#f7374f' }}
           >
-            <FileText className="w-16 h-16 text-purple-600 mb-4" />
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Agente Archivista</h2>
-            <p className="text-gray-600">
+            <FileText className="w-16 h-16 text-white mb-4" />
+            <h2 className="text-2xl font-bold text-white mb-2">Documentacion Pendiente</h2>
+            <p className="text-gray-100">
               Clasificación automática de documentos con extracción de entidades clave
             </p>
           </Link>
 
-          {/* SmartContext Agent */}
+          {/* Indice de Referencia */}
           <Link
             to="/smartcontext"
-            className="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-green-500"
+            className="rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow border-2 border-transparent hover:border-white"
+            style={{ backgroundColor: '#f7374f' }}
           >
-            <Brain className="w-16 h-16 text-green-600 mb-4" />
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">SmartContext Agent</h2>
-            <p className="text-gray-600">
+            <Brain className="w-16 h-16 text-white mb-4" />
+            <h2 className="text-2xl font-bold text-white mb-2">Indice de Referencia</h2>
+            <p className="text-gray-100">
               Análisis estratégico inteligente con recomendaciones accionables
             </p>
           </Link>
-        </div>
-
-        <div className="mt-12 text-center">
-          <div className="bg-white rounded-xl shadow-lg p-6 inline-block">
-            <h3 className="text-lg font-semibold text-gray-900 mb-2">
-              🚀 Backend RAG MCP Server Integration
-            </h3>
-            <p className="text-sm text-gray-600">
-              Powered by Claude AI + MCP Architecture
-            </p>
-          </div>
         </div>
       </div>
     </div>
@@ -86,38 +78,42 @@ function Navigation() {
   if (!user) return null;
 
   return (
-    <nav className="bg-white shadow-md">
+    <nav className="shadow-md" style={{ backgroundColor: '#522546' }}>
       <div className="max-w-7xl mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-2 text-xl font-bold text-gray-900">
+          <Link to="/" className="flex items-center gap-2 text-xl font-bold text-white">
             <Home className="w-6 h-6" />
             Docsier AI
           </Link>
           <div className="flex gap-4 items-center">
             <Link
               to="/secretaria"
-              className="flex items-center gap-2 px-4 py-2 rounded-lg hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 transition-colors"
+              className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:opacity-80 transition-opacity"
+              style={{ backgroundColor: '#2c3e2c' }}
             >
               <Calendar className="w-5 h-5" />
-              Deadlines
+              Fechas Criticas
             </Link>
             <Link
               to="/archivista"
-              className="flex items-center gap-2 px-4 py-2 rounded-lg hover:bg-purple-50 text-gray-700 hover:text-purple-600 transition-colors"
+              className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:opacity-80 transition-opacity"
+              style={{ backgroundColor: '#2c3e2c' }}
             >
               <FileText className="w-5 h-5" />
-              Gestión de Documentos
+              Documentacion Pendiente
             </Link>
             <Link
               to="/smartcontext"
-              className="flex items-center gap-2 px-4 py-2 rounded-lg hover:bg-green-50 text-gray-700 hover:text-green-600 transition-colors"
+              className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:opacity-80 transition-opacity"
+              style={{ backgroundColor: '#2c3e2c' }}
             >
               <Brain className="w-5 h-5" />
-              Contexto Inteligente
+              Indice de Referencia
             </Link>
             <Link
               to="/settings"
-              className="flex items-center gap-2 px-4 py-2 rounded-lg hover:bg-gray-50 text-gray-700 hover:text-gray-900 transition-colors"
+              className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:opacity-80 transition-opacity"
+              style={{ backgroundColor: '#2c3e2c' }}
             >
               <User className="w-5 h-5" />
               Clientes

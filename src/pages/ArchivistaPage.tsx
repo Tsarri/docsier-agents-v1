@@ -93,15 +93,15 @@ export default function ArchivistaPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 to-pink-100 p-6">
+    <div className="min-h-screen p-6" style={{ backgroundColor: '#88304e' }}>
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
-            <FileText className="w-8 h-8 text-purple-600" />
-            <h1 className="text-4xl font-bold text-gray-900">Agente de Documentación y Procesos</h1>
+            <FileText className="w-8 h-8 text-white" />
+            <h1 className="text-4xl font-bold text-white">Documentacion Pendiente</h1>
           </div>
-          <p className="text-gray-600">
+          <p className="text-gray-200">
             Clasificación automática de documentos con extracción de entidades
           </p>
         </div>

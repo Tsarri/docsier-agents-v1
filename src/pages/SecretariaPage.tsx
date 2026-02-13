@@ -204,15 +204,15 @@ export default function SecretariaPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 p-6">
+    <div className="min-h-screen p-6" style={{ backgroundColor: '#88304e' }}>
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
-            <Calendar className="w-8 h-8 text-indigo-600" />
-            <h1 className="text-4xl font-bold text-gray-900">Agente de Reportes Automáticos & Fechas Límite</h1>
+            <Calendar className="w-8 h-8 text-white" />
+            <h1 className="text-4xl font-bold text-white">Fechas Criticas</h1>
           </div>
-          <p className="text-gray-600">
+          <p className="text-gray-200">
             Extracción inteligente de plazos y fechas críticas
           </p>
         </div>

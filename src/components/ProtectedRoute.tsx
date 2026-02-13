@@ -27,7 +27,7 @@ export function ProtectedRoute({ children }: ProtectedRouteProps) {
           <p className="text-sm text-gray-600">
             Si no se redirige automáticamente,{' '}
             <a 
-              href={import.meta.env.VITE_WEBSITE_URL || 'https://0498855a-55c7-4994-b872-d69718b4f3ca.lovableproject.com'} 
+              href={import.meta.env.VITE_WEBSITE_URL || 'http://localhost:8080'} 
               className="text-indigo-600 underline"
             >
               haz clic aquí

@@ -17,7 +17,7 @@ interface AuthContextType {
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
-const WEBSITE_URL = import.meta.env.VITE_WEBSITE_URL || 'https://0498855a-55c7-4994-b872-d69718b4f3ca.lovableproject.com';
+const WEBSITE_URL = import.meta.env.VITE_WEBSITE_URL || 'http://localhost:8080';
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<User | null>(null);

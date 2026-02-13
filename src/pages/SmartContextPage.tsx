@@ -40,14 +40,14 @@ export default function SmartContextPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-green-50 to-teal-100 p-6">
+      <div className="min-h-screen p-6" style={{ backgroundColor: '#88304e' }}>
         <div className="max-w-7xl mx-auto">
           <div className="mb-8">
             <div className="flex items-center gap-3 mb-2">
-              <Brain className="w-8 h-8 text-green-600" />
-              <h1 className="text-4xl font-bold text-gray-900">Documentos Pendientes</h1>
+              <Brain className="w-8 h-8 text-white" />
+              <h1 className="text-4xl font-bold text-white">Indice de Referencia</h1>
             </div>
-            <p className="text-gray-600">
+            <p className="text-gray-200">
               Relaciones de documentos y procesos pendientes entre y de clientes
             </p>
           </div>
@@ -67,14 +67,14 @@ export default function SmartContextPage() {
 
   if (error) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-green-50 to-teal-100 p-6">
+      <div className="min-h-screen p-6" style={{ backgroundColor: '#88304e' }}>
         <div className="max-w-7xl mx-auto">
           <div className="mb-8">
             <div className="flex items-center gap-3 mb-2">
-              <Brain className="w-8 h-8 text-green-600" />
-              <h1 className="text-4xl font-bold text-gray-900">Documentos Pendientes</h1>
+              <Brain className="w-8 h-8 text-white" />
+              <h1 className="text-4xl font-bold text-white">Indice de Referencia</h1>
             </div>
-            <p className="text-gray-600">
+            <p className="text-gray-200">
               Relaciones de documentos y procesos pendientes entre y de clientes
             </p>
           </div>
@@ -87,15 +87,15 @@ export default function SmartContextPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-green-50 to-teal-100 p-6">
+    <div className="min-h-screen p-6" style={{ backgroundColor: '#88304e' }}>
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
-            <Brain className="w-8 h-8 text-green-600" />
-            <h1 className="text-4xl font-bold text-gray-900">Documentos Pendientes</h1>
+            <Brain className="w-8 h-8 text-white" />
+            <h1 className="text-4xl font-bold text-white">Indice de Referencia</h1>
           </div>
-          <p className="text-gray-600">
+          <p className="text-gray-200">
             Relaciones de documentos y procesos pendientes entre y de clientes
           </p>
         </div>

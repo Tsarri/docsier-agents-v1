@@ -243,15 +243,15 @@ export default function SettingsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 p-6">
+    <div className="min-h-screen p-6" style={{ backgroundColor: '#88304e' }}>
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
-            <Settings className="w-8 h-8 text-gray-700" />
-            <h1 className="text-4xl font-bold text-black">Gestión de Clientes</h1>
+            <Settings className="w-8 h-8 text-white" />
+            <h1 className="text-4xl font-bold text-white">Gestión de Clientes</h1>
           </div>
-          <p className="text-gray-600">
+          <p className="text-gray-200">
             Administre clientes y sus documentos
           </p>
         </div>
